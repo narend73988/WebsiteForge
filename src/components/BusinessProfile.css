@@ -1,0 +1,97 @@
+
+.business-profile {
+  width: min(100% - 32px, 550px);
+  margin: 50px auto;
+  padding: 28px;
+  border: 1px solid #E5EAF0;
+  border-radius: 14px;
+  background: #FFFFFF;
+  color: #172B4D;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.business-profile h2 {
+  font-size: 25px;
+}
+
+.business-profile h3 {
+  font-size: 19px;
+  margin-top: 8px;
+}
+
+.business-profile label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+
+.business-profile input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 7px;
+  outline: none;
+}
+
+.business-profile input:focus {
+  border-color: #245B9B;
+  box-shadow: 0 0 0 3px #245B9B20;
+}
+
+.business-profile p {
+  color: #64748B;
+  line-height: 1.6;
+}
+
+.business-profile hr {
+  border: none;
+  border-top: 1px solid #E5EAF0;
+}
+
+
+/* Form submission button */
+
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #245B9B;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-button:hover {
+  background: #174575;
+}
+
+/* Validation errors */
+
+.business-profile .error {
+  color: #DC2626;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* Success message */
+
+.success-message {
+  padding: 16px;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  border-radius: 8px;
+  color: #065F46;
+}
+
+.success-message h3 {
+  margin-bottom: 10px;
+}
+
+.success-message p {
+  color: #065F46;
+  margin: 5px 0;
+}

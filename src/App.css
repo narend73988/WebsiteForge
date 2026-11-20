@@ -1,0 +1,186 @@
+
+/* Main application */
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  color: #172B4D;
+}
+
+/* Header */
+
+.header {
+  width: 100%;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E5EAF0;
+}
+
+.logo {
+  color: #245B9B;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.header nav {
+  display: flex;
+  gap: 28px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: #475569;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Hero section */
+
+.hero {
+  min-height: 490px;
+  padding: 85px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #F5F8FC;
+}
+
+.tagline {
+  padding: 8px 16px;
+  background: #E4EFFB;
+  color: #245B9B;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.15;
+  margin: 24px 0 16px;
+  letter-spacing: -1.5px;
+}
+
+.hero p {
+  max-width: 540px;
+  color: #64748B;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.primary-button {
+  display: inline-block;
+  background: #245B9B;
+  color: #FFFFFF;
+  padding: 15px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.primary-button:hover {
+  background: #174575;
+}
+
+/* How it works */
+
+.how-it-works {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.how-it-works h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-description {
+  color: #64748B;
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  text-align: left;
+}
+
+.step-card {
+  padding: 28px;
+  border: 1px solid #E5EAF0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  transition: transform 0.2s;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+}
+
+.step-card span {
+  color: #245B9B;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.step-card h3 {
+  font-size: 19px;
+  margin: 18px 0 10px;
+}
+
+.step-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Footer */
+
+.footer {
+  padding: 25px;
+  background: #F5F8FC;
+  text-align: center;
+  color: #64748B;
+  font-size: 13px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 700px) {
+  .header {
+    padding: 18px 5%;
+  }
+
+  .header nav {
+    gap: 12px;
+  }
+
+  .header nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 70px 20px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .how-it-works {
+    padding: 55px 6%;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
